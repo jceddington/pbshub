@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "id": "user_001",
+      "email": "john.doe@example.com",
+      "displayName": "John Doe",
+      "photoURL": "https://example.com/avatars/john.jpg",
+      "role": "admin",
+      "teamIds": ["team_001", "team_002"],
+      "createdAt": "2024-01-15T10:30:00Z",
+      "lastLogin": "2024-01-20T14:45:00Z",
+      "isActive": true,
+      "preferences": {
+        "theme": "light",
+        "notifications": true,
+        "language": "en"
+      }
+    },
+    {
+      "id": "user_002",
+      "email": "jane.smith@example.com",
+      "displayName": "Jane Smith",
+      "photoURL": "https://example.com/avatars/jane.jpg",
+      "role": "user",
+      "teamIds": ["team_001"],
+      "createdAt": "2024-01-16T09:15:00Z",
+      "lastLogin": "2024-01-20T16:20:00Z",
+      "isActive": true,
+      "preferences": {
+        "theme": "dark",
+        "notifications": false,
+        "language": "en"
+      }
+    },
+    {
+      "id": "user_003",
+      "email": "bob.wilson@example.com",
+      "displayName": "Bob Wilson",
+      "photoURL": "https://example.com/avatars/bob.jpg",
+      "role": "user",
+      "teamIds": ["team_002"],
+      "createdAt": "2024-01-17T11:45:00Z",
+      "lastLogin": "2024-01-19T13:10:00Z",
+      "isActive": true,
+      "preferences": {
+        "theme": "system",
+        "notifications": true,
+        "language": "es"
+      }
+    }
+  ]
+}

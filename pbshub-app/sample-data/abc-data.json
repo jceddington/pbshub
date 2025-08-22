@@ -1,0 +1,103 @@
+{
+  "abcData": [
+    {
+      "id": "abc_001",
+      "userId": "user_001",
+      "title": "Quarterly Sales Report",
+      "description": "Analysis of Q1 2024 sales performance across all regions",
+      "category": "sales",
+      "tags": ["report", "quarterly", "sales"],
+      "dataPoints": [
+        {
+          "metric": "totalRevenue",
+          "value": 1250000,
+          "unit": "USD",
+          "trend": "up"
+        },
+        {
+          "metric": "newCustomers",
+          "value": 245,
+          "unit": "count",
+          "trend": "up"
+        },
+        {
+          "metric": "conversionRate",
+          "value": 3.2,
+          "unit": "percent",
+          "trend": "stable"
+        }
+      ],
+      "timestamp": "2024-01-20T14:30:00Z",
+      "isPublic": false,
+      "sharedWith": ["team_001"],
+      "fileUrl": "https://storage.example.com/reports/q1-2024-sales.pdf",
+      "fileSize": 2457600
+    },
+    {
+      "id": "abc_002",
+      "userId": "user_002",
+      "title": "Customer Feedback Analysis",
+      "description": "Compilation of customer feedback from Q1 2024",
+      "category": "customer-service",
+      "tags": ["feedback", "analysis", "customer"],
+      "dataPoints": [
+        {
+          "metric": "satisfactionScore",
+          "value": 4.5,
+          "unit": "rating",
+          "trend": "up"
+        },
+        {
+          "metric": "responseTime",
+          "value": 2.1,
+          "unit": "hours",
+          "trend": "down"
+        },
+        {
+          "metric": "resolutionRate",
+          "value": 92,
+          "unit": "percent",
+          "trend": "stable"
+        }
+      ],
+      "timestamp": "2024-01-19T16:45:00Z",
+      "isPublic": true,
+      "sharedWith": ["team_001", "team_002"],
+      "fileUrl": "https://storage.example.com/feedback/q1-2024-analysis.xlsx",
+      "fileSize": 1536000
+    },
+    {
+      "id": "abc_003",
+      "userId": "user_003",
+      "title": "Marketing Campaign Results",
+      "description": "Performance metrics for the Spring 2024 marketing campaign",
+      "category": "marketing",
+      "tags": ["campaign", "marketing", "performance"],
+      "dataPoints": [
+        {
+          "metric": "impressions",
+          "value": 1250000,
+          "unit": "count",
+          "trend": "up"
+        },
+        {
+          "metric": "clickThroughRate",
+          "value": 2.8,
+          "unit": "percent",
+          "trend": "stable"
+        },
+        {
+          "metric": "costPerAcquisition",
+          "value": 45,
+          "unit": "USD",
+          "trend": "down"
+        }
+      ],
+      "timestamp": "2024-01-18T11:20:00Z",
+      "isPublic": false,
+      "sharedWith": ["team_002"],
+      "fileUrl": "https://storage.example.com/marketing/spring-2024-campaign.pdf",
+      "fileSize": 3072000
+    }
+  ]
+}

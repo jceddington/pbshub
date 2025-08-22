@@ -1,0 +1,52 @@
+{
+  "teams": [
+    {
+      "id": "team_001",
+      "name": "Sales Team",
+      "description": "Team responsible for sales operations and revenue generation",
+      "createdBy": "user_001",
+      "createdAt": "2024-01-10T09:00:00Z",
+      "memberCount": 12,
+      "isActive": true,
+      "settings": {
+        "joinPermission": "inviteOnly",
+        "messageRetention": 30,
+        "fileStorageLimit": 1073741824,
+        "maxMembers": 25
+      },
+      "tags": ["sales", "revenue", "b2b"]
+    },
+    {
+      "id": "team_002",
+      "name": "Marketing Team",
+      "description": "Team focused on marketing campaigns and brand awareness",
+      "createdBy": "user_002",
+      "createdAt": "2024-01-12T14:30:00Z",
+      "memberCount": 8,
+      "isActive": true,
+      "settings": {
+        "joinPermission": "requestToJoin",
+        "messageRetention": 60,
+        "fileStorageLimit": 2147483648,
+        "maxMembers": 20
+      },
+      "tags": ["marketing", "campaigns", "branding"]
+    },
+    {
+      "id": "team_003",
+      "name": "Customer Support",
+      "description": "Team dedicated to customer service and support operations",
+      "createdBy": "user_003",
+      "createdAt": "2024-01-14T11:15:00Z",
+      "memberCount": 15,
+      "isActive": true,
+      "settings": {
+        "joinPermission": "inviteOnly",
+        "messageRetention": 90,
+        "fileStorageLimit": 536870912,
+        "maxMembers": 30
+      },
+      "tags": ["support", "customer-service", "helpdesk"]
+    }
+  ]
+}

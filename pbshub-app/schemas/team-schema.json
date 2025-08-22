@@ -1,0 +1,75 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Team",
+  "description": "Schema for team profiles in PBS Hub",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier for the team"
+    },
+    "name": {
+      "type": "string",
+      "description": "Name of the team",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed description of the team",
+      "maxLength": 500
+    },
+    "createdBy": {
+      "type": "string",
+      "description": "ID of the user who created the team"
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Timestamp when the team was created"
+    },
+    "memberCount": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of members in the team"
+    },
+    "isActive": {
+      "type": "boolean",
+      "description": "Whether the team is currently active"
+    },
+    "settings": {
+      "type": "object",
+      "properties": {
+        "joinPermission": {
+          "type": "string",
+          "enum": ["inviteOnly", "requestToJoin", "open"],
+          "description": "Team join permission settings"
+        },
+        "messageRetention": {
+          "type": "integer",
+          "description": "Retention period for messages in days"
+        },
+        "fileStorageLimit": {
+          "type": "integer",
+          "description": "Maximum file storage limit in bytes"
+        },
+        "maxMembers": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Maximum number of members allowed in the team"
+        }
+      },
+      "required": ["joinPermission", "messageRetention", "fileStorageLimit", "maxMembers"],
+      "additionalProperties": false
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Array of tags for categorization"
+    }
+  },
+  "required": ["id", "name", "createdBy", "createdAt", "isActive"],
+  "additionalProperties": false
+}

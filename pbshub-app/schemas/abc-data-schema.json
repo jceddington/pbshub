@@ -1,0 +1,96 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ABC Data",
+  "description": "Schema for ABC data entries in PBS Hub",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier for the data entry"
+    },
+    "userId": {
+      "type": "string",
+      "description": "ID of the user who created this data"
+    },
+    "title": {
+      "type": "string",
+      "description": "Title of the data entry",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed description of the data",
+      "maxLength": 1000
+    },
+    "category": {
+      "type": "string",
+      "enum": ["sales", "marketing", "customer-service", "operations", "finance"],
+      "description": "Category of the data"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Array of tags for categorization",
+      "maxItems": 10
+    },
+    "dataPoints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "metric": {
+            "type": "string",
+            "description": "Name of the metric"
+          },
+          "value": {
+            "type": ["number", "string"],
+            "description": "Value of the metric"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Unit of measurement"
+          },
+          "trend": {
+            "type": "string",
+            "enum": ["up", "down", "stable", "unknown"],
+            "description": "Trend direction"
+          }
+        },
+        "required": ["metric", "value"],
+        "additionalProperties": false
+      },
+      "description": "Array of data points and metrics"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When this data was created/updated"
+    },
+    "isPublic": {
+      "type": "boolean",
+      "description": "Whether this data is publicly accessible"
+    },
+    "sharedWith": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Array of team IDs this data is shared with"
+    },
+    "fileUrl": {
+      "type": "string",
+      "format": "uri",
+      "description": "URL to associated file if any"
+    },
+    "fileSize": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Size of associated file in bytes"
+    }
+  },
+  "required": ["id", "userId", "title", "category", "timestamp", "isPublic"],
+  "additionalProperties": false
+}

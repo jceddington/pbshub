@@ -1,0 +1,42 @@
+{
+  "development": {
+    "firebase": {
+      "apiKey": "dev-api-key-12345",
+      "authDomain": "pbshub-dev.firebaseapp.com",
+      "projectId": "pbshub-dev",
+      "storageBucket": "pbshub-dev.appspot.com",
+      "messagingSenderId": "1234567890",
+      "appId": "1:1234567890:web:abcdef123456"
+    },
+    "databaseURL": "https://pbshub-dev-default-rtdb.firebaseio.com",
+    "emulator": {
+      "host": "localhost",
+      "firestorePort": 8080,
+      "authPort": 9099,
+      "functionsPort": 5001,
+      "storagePort": 9199
+    }
+  },
+  "staging": {
+    "firebase": {
+      "apiKey": "staging-api-key-67890",
+      "authDomain": "pbshub-staging.firebaseapp.com",
+      "projectId": "pbshub-staging",
+      "storageBucket": "pbshub-staging.appspot.com",
+      "messagingSenderId": "0987654321",
+      "appId": "1:0987654321:web:ghijkl789012"
+    },
+    "databaseURL": "https://pbshub-staging-default-rtdb.firebaseio.com"
+  },
+  "production": {
+    "firebase": {
+      "apiKey": "prod-api-key-abcde",
+      "authDomain": "pbshub-prod.firebaseapp.com",
+      "projectId": "pbshub-prod",
+      "storageBucket": "pbshub-prod.appspot.com",
+      "messagingSenderId": "1122334455",
+      "appId": "1:1122334455:web:mnopqr345678"
+    },
+    "databaseURL": "https://pbshub-prod-default-rtdb.firebaseio.com"
+  }
+}

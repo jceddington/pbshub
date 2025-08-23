@@ -123,11 +123,7 @@ lib-cov
 
 # Cache directories
 .cache/
-../.cache/
-../.cache/**
-.cache/**
-../.cache/firebase/
-../.cache/firebase/**
+.firebase/
 
 # System and IDE files
 .idea/
